@@ -1,1 +1,1 @@
-xFeatures is the output of the function GetSigFeatures(). It consists of the chosen features with the corresponding calculated values. The values are calculated by the subfunctions in GetSigFeatures()
+xFeatures is the output of the function GetSigFeatures(). It consists of the chosen features with the corresponding calculated values. The values are calculated by the subfunctions in GetSigFeatures().
