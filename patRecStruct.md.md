@@ -15,7 +15,7 @@
   * movOutIdx (index for the movements related to the output
   * normSets (normalization information, struct)
   * floorNoise (average feature value during the resting period)
-  * patRecTrained
+  * patRecTrained (struct)
   * trTime (training time)
   * tTime (testing time)
   * acc (accuracy per movement plus the over all accuracy in the last row)
